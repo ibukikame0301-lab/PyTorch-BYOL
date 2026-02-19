@@ -4,6 +4,7 @@
 ![Image of Yaktocat](./assets/arch.png)
 
 ## Installation
+## インストール
 
 Clone the repository and run
 ```
